@@ -16,4 +16,6 @@ Open `CalBasic.xcworkspace` in Xcode and run.
 
 ## Demo
 
+https://github.com/user-attachments/assets/a59c132f-40df-40ef-93b5-5a351bbc0a7e
+
 
