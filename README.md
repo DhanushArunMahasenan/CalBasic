@@ -18,4 +18,7 @@ Open `CalBasic.xcworkspace` in Xcode and run.
 
 https://github.com/user-attachments/assets/a59c132f-40df-40ef-93b5-5a351bbc0a7e
 
+# App Store 
+
+<img width="590" height="1278" alt="CalBasic_AppStore" src="https://github.com/user-attachments/assets/a154920e-0130-446f-8ec4-042ed65fb241" />
 
